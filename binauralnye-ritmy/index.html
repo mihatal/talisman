@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Бинауральные ритмы: слушать онлайн бесплатно для сна и фокуса</title>
+<meta name="description" content="Включите бинауральные ритмы онлайн, бесплатно и без регистрации. 10 режимов от 2 до 40 Гц: для сна, медитации, расслабления и концентрации. Нужны только наушники.">
+<link rel="canonical" href="https://mihatal.github.io/talisman/binauralnye-ritmy/">
+<link rel="alternate" hreflang="ru" href="https://mihatal.github.io/talisman/binauralnye-ritmy/">
+<link rel="alternate" hreflang="en" href="https://mihatal.github.io/talisman/binaural-beats/">
+<link rel="alternate" hreflang="x-default" href="https://mihatal.github.io/talisman/binaural-beats/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Бинауральные ритмы: слушать онлайн бесплатно для сна и фокуса">
+<meta property="og:description" content="Включите бинауральные ритмы онлайн, бесплатно и без регистрации. 10 режимов от 2 до 40 Гц: для сна, медитации, расслабления и концентрации. Нужны только наушники.">
+<meta property="og:url" content="https://mihatal.github.io/talisman/binauralnye-ritmy/">
+<meta property="og:image" content="https://mihatal.github.io/talisman/binauralnye-ritmy/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Бинауральные ритмы онлайн", "url": "https://mihatal.github.io/talisman/binauralnye-ritmy/", "description": "Включите бинауральные ритмы онлайн, бесплатно и без регистрации. 10 режимов от 2 до 40 Гц: для сна, медитации, расслабления и концентрации. Нужны только наушники.", "inLanguage": "ru", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any", "browserRequirements": "Web Audio API", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ru", "mainEntity": [{"@type": "Question", "name": "Можно ли слушать без наушников?", "acceptedAnswer": {"@type": "Answer", "text": "Звук будет, но бинаурального эффекта не получится: через колонки оба уха слышат оба тона сразу. Нужны стереонаушники, проводные или беспроводные."}}, {"@type": "Question", "name": "Вредны ли бинауральные ритмы?", "acceptedAnswer": {"@type": "Answer", "text": "Для здорового человека тихий звук в наушниках обычно безопасен. При эпилепсии, кардиостимуляторе или беременности сначала спросите врача. Не включайте их за рулём и там, где нужна быстрая реакция. Лечение они не заменяют."}}, {"@type": "Question", "name": "Сколько времени слушать?", "acceptedAnswer": {"@type": "Answer", "text": "Строгой нормы нет. Попробуйте 20 или 30 минут и смотрите на самочувствие. Если стало неприятно или заболела голова, выключите."}}, {"@type": "Question", "name": "Можно ли скачать бинауральные ритмы?", "acceptedAnswer": {"@type": "Answer", "text": "Отдельного файла нет, но страницу можно добавить на экран «Домой» как приложение. После первого открытия она работает без интернета."}}, {"@type": "Question", "name": "Зачем нужны 40 Гц?", "acceptedAnswer": {"@type": "Answer", "text": "Это гамма-диапазон, его связывают с концентрацией. На 32 и 40 Гц отдельные удары почти не слышны, они сливаются в ровное гудение, так и должно быть."}}, {"@type": "Question", "name": "Это бесплатно?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Все 10 режимов открыты, регистрация не нужна."}}]}]</script>
+<meta name="theme-color" content="#0b0d14">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ритмы">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{--bg:#0b0d14;--line:rgba(255,255,255,.09);--text:#eef0f6;--muted:#8a90a6;--state:#e8b35a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--text);
+  font:15px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;overscroll-behavior:none}
+body{position:relative;min-height:100vh;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+canvas#bg{position:absolute;left:0;top:0;width:100%;height:100vh;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+.wrap{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:20px 16px 40px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1{font-size:19px;font-weight:600;margin:0}
+.hint{color:var(--muted);font-size:13px;display:flex;align-items:center;gap:6px}
+.hint svg{width:16px;height:16px}
+.hero{text-align:center;margin:44px 0 0}
+.hz{font-size:76px;font-weight:200;letter-spacing:-1px;line-height:1;font-variant-numeric:tabular-nums}
+.hz small{font-size:24px;color:var(--muted);margin-left:4px;font-weight:300}
+.state{margin-top:10px;font-size:17px;color:var(--state);transition:color .6s}
+.state span{color:var(--muted)}
+.play{margin:30px auto 0;width:84px;height:84px;border-radius:50%;border:0;background:#fff;color:#0b0d14;
+  display:grid;place-items:center;cursor:pointer;box-shadow:0 0 0 10px rgba(255,255,255,.06)}
+.play svg{width:34px;height:34px}
+.status{text-align:center;color:var(--muted);font-size:13px;min-height:20px;margin-top:14px}
+.presets{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+.p{display:flex;align-items:baseline;gap:10px;padding:13px 14px;border-radius:14px;border:1px solid var(--line);
+  background:rgba(18,21,32,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  color:var(--text);font:inherit;text-align:left;cursor:pointer}
+.p b{font-weight:500;font-variant-numeric:tabular-nums;min-width:44px}
+.p span{color:var(--muted);font-size:13px;line-height:1.25}
+.p.on{border-color:var(--c);box-shadow:inset 0 0 0 1px var(--c)}
+.p.on span{color:var(--c)}
+.vol{display:flex;align-items:center;gap:12px;margin-top:22px;color:var(--muted)}
+.vol svg{width:18px;height:18px;flex:none}
+input[type=range]{-webkit-appearance:none;appearance:none;background:transparent;height:28px;width:100%}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:rgba(255,255,255,.18)}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:rgba(255,255,255,.18)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#fff;margin-top:-9px}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border:0;border-radius:50%;background:#fff}
+@media (max-width:380px){.p{padding:11px 10px;gap:8px}.p b{min-width:38px}}
+.lang{color:var(--text);font-size:15px;padding:8px 0 8px 12px}
+.lead{color:var(--muted);margin:6px 0 0;max-width:44ch}
+.hint{justify-content:center;margin-top:14px;font-size:15px}
+.hero{margin-top:36px}
+.txt{margin-top:64px;font-size:17px;line-height:1.6}
+.txt h2{font-size:24px;line-height:1.25;font-weight:600;margin:52px 0 14px;text-wrap:balance}
+.txt p,.txt ol{margin:0 0 14px;text-wrap:pretty}
+.txt ol{padding-left:22px}.txt li{margin-bottom:8px}
+.txt a{color:var(--text);text-underline-offset:3px}
+.txt table{width:100%;border-collapse:collapse;margin:4px 0 14px}
+.txt td{padding:12px 0;border-top:1px solid var(--line);vertical-align:top}
+.txt td:first-child{white-space:nowrap;padding-right:18px;font-variant-numeric:tabular-nums}
+.txt details{border-top:1px solid var(--line)}
+.txt details:last-of-type{border-bottom:1px solid var(--line)}
+.txt summary{cursor:pointer;padding:14px 28px 14px 0;font-weight:500;list-style:none;position:relative}
+.txt summary::-webkit-details-marker{display:none}
+.txt summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:24px;line-height:1.3;color:var(--muted)}
+.txt details[open] summary::after{content:"\2212"}
+.txt details p{padding-right:28px}
+:focus-visible{outline:2px solid var(--state);outline-offset:3px}
+.p b{white-space:nowrap}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas>
+<div class="wrap">
+  <header>
+    <h1>Бинауральные ритмы онлайн</h1>
+    <a class="lang" href="../binaural-beats/" hreflang="en" lang="en">English</a>
+  </header>
+  <p class="lead">Наденьте наушники, выберите режим и слушайте. Бесплатно, без регистрации и рекламы.</p>
+  <section class="hero">
+    <div class="hz"><span id="hzVal">16</span><small>Гц</small></div>
+    <div class="state" id="stateTxt"></div>
+    <button class="play" id="bPlay" aria-label="Включить"><svg id="icPlay" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></button>
+    <div class="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="2" y="14" width="5" height="7" rx="2"/><rect x="17" y="14" width="5" height="7" rx="2"/></svg>Слушайте в наушниках</div>
+    <div class="status" id="status" role="status"></div>
+  </section>
+  <div class="presets" id="presets"><button class="p" data-i="0" style="--c:#8a7cf0"><b>2 Гц</b><span>Дельта<br>глубокий сон</span></button><button class="p" data-i="1" style="--c:#8a7cf0"><b>3 Гц</b><span>Дельта<br>спокойный сон</span></button><button class="p" data-i="2" style="--c:#5b9cf0"><b>4 Гц</b><span>Тета<br>засыпание</span></button><button class="p" data-i="3" style="--c:#5b9cf0"><b>6 Гц</b><span>Тета<br>медитация</span></button><button class="p" data-i="4" style="--c:#4fc3b5"><b>8 Гц</b><span>Альфа<br>расслабление</span></button><button class="p" data-i="5" style="--c:#4fc3b5"><b>12 Гц</b><span>Альфа<br>спокойное внимание</span></button><button class="p" data-i="6" style="--c:#e8b35a"><b>16 Гц</b><span>Бета<br>фокус</span></button><button class="p" data-i="7" style="--c:#e8b35a"><b>24 Гц</b><span>Бета<br>активная работа</span></button><button class="p" data-i="8" style="--c:#e4708a"><b>32 Гц</b><span>Гамма<br>сложные задачи</span></button><button class="p" data-i="9" style="--c:#e4708a"><b>40 Гц</b><span>Гамма<br>концентрация</span></button></div>
+  <div class="vol">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+    <input type="range" id="vol" min="0" max="100" step="1" aria-label="Громкость">
+  </div>
+  <main class="txt">
+<h2>Как слушать бинауральные ритмы</h2>
+<ol><li><b>Наденьте наушники.</b> Левое и правое ухо должны слышать разные тоны, через колонки они смешаются.</li>
+<li><b>Выберите режим под задачу.</b> Для сна берите 2 или 3 Гц, для работы начните с 16 Гц.</li>
+<li><b>Сделайте тихо.</b> Звук должен оставаться фоном, под который легко думать или засыпать.</li></ol>
+<h2>Какую частоту выбрать</h2>
+<table><tr><td>2 и 3 Гц</td><td>Дельта. Включайте ночью, когда уже лежите в кровати.</td></tr><tr><td>4 и 6 Гц</td><td>Тета. Подходят для засыпания, медитации и дыхательных практик.</td></tr><tr><td>8 и 12 Гц</td><td>Альфа. Для отдыха после работы и короткой паузы днём.</td></tr><tr><td>16 и 24 Гц</td><td>Бета. Фон для работы, учёбы и чтения.</td></tr><tr><td>32 и 40 Гц</td><td>Гамма. Для задач, где нужна полная концентрация.</td></tr></table>
+<p>Так частоты принято делить по аналогии с волнами мозга: дельта чаще встречается в глубоком сне, бета во время активной работы. <b>Ощущения у всех разные,</b> поэтому попробуйте соседние режимы и оставьте тот, под который вам комфортно.</p>
+<h2>Бинауральные ритмы для сна</h2>
+<p>Начните с 4 Гц, пока засыпаете, или сразу включите 2 Гц. Поставьте громкость чуть выше тишины. <b>Удобнее всего мягкие наушники для сна,</b> в них можно лежать на боку.</p>
+<h2>Для работы и концентрации</h2>
+<p>Включите 16 Гц и займитесь одной задачей. В звуке нет слов и мелодии, поэтому он не отвлекает, как обычная музыка. <b>Если кажется резким,</b> переключитесь на 12 Гц.</p>
+<h2>Для медитации и отдыха</h2>
+<p>Для медитации подойдут 6 Гц, для короткого отдыха днём 8 Гц. Сядьте удобно, закройте глаза и следите за тем, <b>как звук медленно переходит из одного уха в другое.</b></p>
+<h2>Что такое бинауральные ритмы простыми словами</h2>
+<p>В одно ухо подают тон 139 Гц, в другое 155 Гц. Разница между ними 16 Гц, и мозг слышит её как <b>мягкую пульсацию, которой в самих тонах нет.</b> Эта пульсация и называется бинауральным ритмом.</p>
+<p>Звук создаётся прямо в вашем браузере: это два чистых тона, без записанной музыки.</p>
+<h2>Работают ли бинауральные ритмы</h2>
+<p>Единого ответа у учёных пока нет. <a href="https://doi.org/10.1007/s00426-018-1066-8" rel="noopener">Анализ 22 исследований (2019)</a> нашёл <b>средний по силе эффект</b> на внимание, память, тревогу и боль. В нём же отмечено, что слушать дольше полезнее.</p>
+<p><a href="https://doi.org/10.1371/journal.pone.0286023" rel="noopener">Обзор 14 исследований (2023)</a> проверял, подстраиваются ли волны мозга под ритм. <b>Пять работ это подтвердили, восемь нет,</b> у одной результат смешанный. Так что относитесь к ритмам как к приятному фону: помогает вам, значит, пользуйтесь.</p><h2>Частые вопросы</h2><details><summary>Можно ли слушать без наушников?</summary><p>Звук будет, но бинаурального эффекта не получится: через колонки оба уха слышат оба тона сразу. Нужны стереонаушники, проводные или беспроводные.</p></details><details><summary>Вредны ли бинауральные ритмы?</summary><p>Для здорового человека тихий звук в наушниках обычно безопасен. При эпилепсии, кардиостимуляторе или беременности сначала спросите врача. Не включайте их за рулём и там, где нужна быстрая реакция. Лечение они не заменяют.</p></details><details><summary>Сколько времени слушать?</summary><p>Строгой нормы нет. Попробуйте 20 или 30 минут и смотрите на самочувствие. Если стало неприятно или заболела голова, выключите.</p></details><details><summary>Можно ли скачать бинауральные ритмы?</summary><p>Отдельного файла нет, но страницу можно добавить на экран «Домой» как приложение. После первого открытия она работает без интернета.</p></details><details><summary>Зачем нужны 40 Гц?</summary><p>Это гамма-диапазон, его связывают с концентрацией. На 32 и 40 Гц отдельные удары почти не слышны, они сливаются в ровное гудение, так и должно быть.</p></details><details><summary>Это бесплатно?</summary><p>Да. Все 10 режимов открыты, регистрация не нужна.</p></details>
+  </main>
+</div>
+<audio id="loopAudio" loop playsinline preload="auto"></audio>
+
+<script>
+'use strict';
+/* Схема звука: 10 чистых тонов от 138,59 Гц. Ритм = разница двух тонов.
+   Каждый тон плавно переплывает из уха в ухо, у каждого свой период. */
+const BASE = 138.59;
+const OFFS = [0, 1, 3, 4, 6, 8, 12, 16, 24, 32, 40];
+const PAN  = [22.5, 21.5, 20.5, 19.5, 18.5, 17.5, 16.5, 15.5, 14.5, 13.5, 12.5];
+const AMP = 0.36;
+const PRESETS = [{"hz": 2, "st": "Дельта", "d": "глубокий сон", "t": [1, 2], "c": "#8a7cf0"}, {"hz": 3, "st": "Дельта", "d": "спокойный сон", "t": [0, 2], "c": "#8a7cf0"}, {"hz": 4, "st": "Тета", "d": "засыпание", "t": [0, 3], "c": "#5b9cf0"}, {"hz": 6, "st": "Тета", "d": "медитация", "t": [0, 4], "c": "#5b9cf0"}, {"hz": 8, "st": "Альфа", "d": "расслабление", "t": [0, 5], "c": "#4fc3b5"}, {"hz": 12, "st": "Альфа", "d": "спокойное внимание", "t": [0, 6], "c": "#4fc3b5"}, {"hz": 16, "st": "Бета", "d": "фокус", "t": [0, 7], "c": "#e8b35a"}, {"hz": 24, "st": "Бета", "d": "активная работа", "t": [0, 8], "c": "#e8b35a"}, {"hz": 32, "st": "Гамма", "d": "сложные задачи", "t": [0, 9], "c": "#e4708a"}, {"hz": 40, "st": "Гамма", "d": "концентрация", "t": [0, 10], "c": "#e4708a"}];
+
+const LOOP = 120, LSR = 22050;   // фоновый режим: бесшовная петля 2 мин
+const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const MODE = isIOS ? 'loop' : 'live';
+
+let S = {preset:6, volume:.8};
+try{ Object.assign(S, JSON.parse(localStorage.getItem('binaural.site')) || {}); }catch(e){}
+if(!PRESETS[S.preset]) S.preset = 6;
+const save = () => { try{ localStorage.setItem('binaural.site', JSON.stringify(S)); }catch(e){} };
+
+/* ---------- синтез ---------- */
+const qz = (f, on) => on ? Math.round(f * LOOP) / LOOP : f;
+const carrierF = (i, quant) => qz(BASE + OFFS[i], quant);
+const panF = (i, quant) => quant ? Math.max(1, Math.round(LOOP / PAN[i])) / LOOP : 1 / PAN[i];
+
+// |sin| и |cos| как волны для панорамы (постоянная мощность: L² + R² = 1)
+function panWaves(ctx){
+  const N = 24, rL = new Float32Array(N + 1), rR = new Float32Array(N + 1), im = new Float32Array(N + 1);
+  for(let k = 1; k <= N; k++){ const c = -(4 / Math.PI) / (4 * k * k - 1); rL[k] = c; rR[k] = k % 2 ? -c : c; }
+  return [ctx.createPeriodicWave(rL, im, {disableNormalization:true}), ctx.createPeriodicWave(rR, im, {disableNormalization:true})];
+}
+
+function buildGraph(ctx, dest, preset, quant){
+  const [wL, wR] = panWaves(ctx);
+  const master = ctx.createGain(); master.gain.value = 0; master.connect(dest);
+  const merger = ctx.createChannelMerger(2); merger.connect(master);
+  const srcs = [];
+  PRESETS[preset].t.forEach(i => {
+    const osc = ctx.createOscillator(); osc.frequency.value = carrierF(i, quant);
+    [[wL, 0], [wR, 1]].forEach(([w, ch]) => {
+      const g = ctx.createGain(); g.gain.value = AMP * 2 / Math.PI;   // постоянная часть |sin|
+      const lfo = ctx.createOscillator(); lfo.setPeriodicWave(w); lfo.frequency.value = panF(i, quant);
+      const lg = ctx.createGain(); lg.gain.value = AMP;
+      lfo.connect(lg); lg.connect(g.gain);
+      osc.connect(g); g.connect(merger, 0, ch);
+      lfo.start(0); srcs.push(lfo);
+    });
+    osc.start(0); srcs.push(osc);
+  });
+  return {master, srcs};
+}
+
+/* ---------- живой режим (компьютер) ---------- */
+const Live = {
+  ctx:null, G:null,
+  async start(){
+    if(!this.ctx) this.ctx = new (window.AudioContext || window.webkitAudioContext)({latencyHint:'playback'});
+    await this.ctx.resume();
+    this.swap(2);
+  },
+  swap(fadeIn = 1.2){
+    const ctx = this.ctx, t = ctx.currentTime, old = this.G;
+    if(old) this.fadeOut(old, 1.2);
+    this.G = buildGraph(ctx, ctx.destination, S.preset, false);
+    this.G.master.gain.setValueAtTime(0, t);
+    this.G.master.gain.linearRampToValueAtTime(S.volume * S.volume, t + fadeIn);
+  },
+  fadeOut(G, sec){
+    const t = this.ctx.currentTime;
+    G.master.gain.cancelScheduledValues(t);
+    G.master.gain.setValueAtTime(G.master.gain.value, t);
+    G.master.gain.linearRampToValueAtTime(0, t + sec);
+    setTimeout(() => { G.srcs.forEach(s => { try{ s.stop(); }catch(e){} }); G.master.disconnect(); }, sec * 1000 + 100);
+  },
+  preset(){ this.swap(); },
+  volume(){ if(this.G) this.G.master.gain.setTargetAtTime(S.volume * S.volume, this.ctx.currentTime, .05); },
+  stop(){ if(this.G){ this.fadeOut(this.G, .6); this.G = null; } },
+};
+
+/* ---------- фоновый режим (айфон: играет при заблокированном экране) ---------- */
+const Loop = {
+  el:document.getElementById('loopAudio'), url:null, busy:false, again:false, on:false,
+  async render(){
+    const oc = new OfflineAudioContext(2, LOOP * LSR, LSR);
+    const G = buildGraph(oc, oc.destination, S.preset, true);
+    G.master.gain.value = S.volume * S.volume;
+    return URL.createObjectURL(toWav(await oc.startRendering()));
+  },
+  async refresh(keepPos){
+    if(this.busy){ this.again = true; return; }
+    this.busy = true;
+    try{
+      do{
+        this.again = false;
+        const url = await this.render();
+        const pos = keepPos && this.url ? this.el.currentTime % LOOP : 0;
+        const old = this.url; this.url = url; this.el.src = url;
+        await new Promise(r => this.el.addEventListener('loadedmetadata', r, {once:true}));
+        try{ this.el.currentTime = pos; }catch(e){}
+        if(this.on) await this.el.play();
+        if(old) URL.revokeObjectURL(old);
+      } while(this.again);
+    } finally { this.busy = false; }
+  },
+  async start(){
+    this.on = true;
+    // запускаем элемент прямо в нажатии, иначе айфон не даст звук
+    this.el.src = this.url || SILENCE; this.el.play().catch(() => {});
+    setStatus("Готовлю звук…");
+    await this.refresh(false);
+    setStatus('');
+  },
+  preset(){ if(this.on) this.refresh(false); },
+  volume(){ if(this.on){ clearTimeout(this.t); this.t = setTimeout(() => this.refresh(true), 300); } },
+  stop(){ this.on = false; this.el.pause(); },
+};
+
+function toWav(buf){
+  const n = buf.length, sr = buf.sampleRate, L = buf.getChannelData(0), R = buf.getChannelData(1);
+  const dv = new DataView(new ArrayBuffer(44 + n * 4));
+  const w = (o, s) => { for(let i = 0; i < s.length; i++) dv.setUint8(o + i, s.charCodeAt(i)); };
+  w(0,'RIFF'); dv.setUint32(4, 36 + n * 4, true); w(8,'WAVE'); w(12,'fmt ');
+  dv.setUint32(16,16,true); dv.setUint16(20,1,true); dv.setUint16(22,2,true);
+  dv.setUint32(24,sr,true); dv.setUint32(28,sr*4,true); dv.setUint16(32,4,true); dv.setUint16(34,16,true);
+  w(36,'data'); dv.setUint32(40, n * 4, true);
+  for(let i = 0, o = 44; i < n; i++, o += 4){
+    dv.setInt16(o, Math.max(-1, Math.min(1, L[i])) * 32767, true);
+    dv.setInt16(o + 2, Math.max(-1, Math.min(1, R[i])) * 32767, true);
+  }
+  return new Blob([dv], {type:'audio/wav'});
+}
+const SILENCE = URL.createObjectURL(toWav(new AudioBuffer({length:2205, numberOfChannels:2, sampleRate:LSR})));
+
+/* ---------- управление ---------- */
+const P = MODE === 'loop' ? Loop : Live;
+let playing = false;
+const $ = id => document.getElementById(id);
+const setStatus = t => $('status').textContent = t;
+
+async function play(){
+  if(navigator.audioSession){ try{ navigator.audioSession.type = 'playback'; }catch(e){} }
+  playing = true; render();
+  try{ await P.start(); }catch(e){ console.error(e); setStatus("Звук не запустился: " + e.message); playing = false; render(); }
+}
+function stop(){ playing = false; P.stop(); render(); }
+function toggle(){ playing ? stop() : play(); }
+function choose(i){
+  if(i === S.preset && playing) return;
+  S.preset = i; save(); render();
+  playing ? P.preset() : play();
+}
+
+$('presets').onclick = e => { const b = e.target.closest('.p'); if(b) choose(+b.dataset.i); };
+$('bPlay').onclick = toggle;
+$('vol').value = Math.round(S.volume * 100);
+$('vol').addEventListener('input', e => { S.volume = +e.target.value / 100; save(); if(MODE === 'live' && playing) P.volume(); });
+$('vol').addEventListener('change', () => { if(MODE === 'loop') P.volume(); });
+document.addEventListener('keydown', e => {
+  if(e.target !== document.body) return;   // не мешаем кнопкам, вопросам и ползунку
+  if(e.code === 'Space'){ e.preventDefault(); toggle(); }
+  if(e.code === 'ArrowRight') choose(Math.min(PRESETS.length - 1, S.preset + 1));
+  if(e.code === 'ArrowLeft') choose(Math.max(0, S.preset - 1));
+});
+// айфон сам остановил (звонок, наушники вынули) — синхронизируем кнопку
+Loop.el.addEventListener('pause', () => { if(MODE === 'loop' && playing && !Loop.busy){ playing = false; Loop.on = false; render(); } });
+Loop.el.addEventListener('play', () => { if(MODE === 'loop' && !playing && Loop.url){ playing = true; Loop.on = true; render(); } });
+
+function render(){
+  const p = PRESETS[S.preset], col = p.c;
+  document.documentElement.style.setProperty('--state', col);
+  $('hzVal').textContent = p.hz;
+  $('stateTxt').innerHTML = `${p.st} <span>· ${p.d}</span>`;
+  $('presets').querySelectorAll('.p').forEach((b, i) => b.classList.toggle('on', i === S.preset));
+  $('bPlay').setAttribute('aria-label', playing ? "Остановить" : "Включить");
+  $('icPlay').innerHTML = playing ? '<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>' : '<path d="M7 4.5v15l13-7.5z"/>';
+  if('mediaSession' in navigator){
+    navigator.mediaSession.playbackState = playing ? 'playing' : 'paused';
+    navigator.mediaSession.metadata = new MediaMetadata({title:`${p.hz} Гц · ${p.d}`, artist:"Бинауральные ритмы онлайн",
+      artwork:[{src:'icon-512.png', sizes:'512x512', type:'image/png'}]});
+    navigator.mediaSession.setActionHandler('play', () => { if(!playing) play(); });
+    navigator.mediaSession.setActionHandler('pause', () => { if(playing) stop(); });
+    navigator.mediaSession.setActionHandler('nexttrack', () => choose((S.preset + 1) % PRESETS.length));
+    navigator.mediaSession.setActionHandler('previoustrack', () => choose((S.preset + PRESETS.length - 1) % PRESETS.length));
+  }
+}
+
+/* ---------- фон ---------- */
+const cv = $('bg'), cx = cv.getContext('2d');
+let W, H, DPR, phase = 0, lastT = 0, energy = .3;
+const resize = () => { DPR = Math.min(2, devicePixelRatio || 1); W = cv.width = innerWidth * DPR; H = cv.height = innerHeight * DPR; };
+addEventListener('resize', resize); resize();
+const hexA = (hex, a) => { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a})`; };
+function frame(t){
+  requestAnimationFrame(frame);
+  if(document.hidden || scrollY > innerHeight || t - lastT < 33) return;
+  const dt = Math.min(.1, (t - lastT) / 1000); lastT = t;
+  energy += ((playing ? 1 : .3) - energy) * dt * .8;
+  const p = PRESETS[S.preset];
+  phase += dt * (0.15 + Math.log2(p.hz + 1) * 0.12) * energy;   // плавно, без мерцания
+  const col = p.c;
+  cx.clearRect(0, 0, W, H);
+  const lines = 34, cxp = W * .5, cyp = H * .22;
+  cx.lineWidth = 1.2 * DPR;
+  for(let i = 0; i < lines; i++){
+    const r0 = (i / lines) * Math.max(W, H) * .9 + 40 * DPR;
+    cx.strokeStyle = hexA(col, (0.07 + 0.22 * (1 - i / lines)) * (.55 + energy * .45));
+    cx.beginPath();
+    for(let k = 0; k <= 120; k++){
+      const th = k / 120 * Math.PI * 2;
+      const wob = Math.sin(th * 3 + phase + i * .35) * 10 + Math.sin(th * 5 - phase * 1.3 + i * .2) * 6;
+      const r = r0 + wob * DPR * (1 + i * .04);
+      const x = cxp + Math.cos(th) * r * 1.15, y = cyp + Math.sin(th) * r * .85;
+      k ? cx.lineTo(x, y) : cx.moveTo(x, y);
+    }
+    cx.stroke();
+  }
+}
+requestAnimationFrame(frame);
+
+render();
+if('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
